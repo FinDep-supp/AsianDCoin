@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Asian Develop Coin | Secure Portal</title>
+    <style>
+        :root {
+            --bg-dark: #1a1a1a;
+            --card-bg: #242424;
+            --header-red: #8b0000;
+            --text-gray: #d1d1d1;
+            --accent-red: #b30000;
+            --border-color: #333;
+        }
+
+        body {
+            font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+            background-color: var(--bg-dark);
+            color: var(--text-gray);
+            margin: 0;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+        }
+
+        .container {
+            width: 100%;
+            max-width: 750px;
+            padding: 40px;
+            background: var(--card-bg);
+            border: 1px solid var(--border-color);
+            box-shadow: 0 15px 35px rgba(0,0,0,0.5);
+            border-radius: 4px;
+        }
+
+        header {
+            border-bottom: 2px solid var(--header-red);
+            margin-bottom: 30px;
+            padding-bottom: 15px;
+        }
+
+        h1 {
+            color: var(--header-red);
+            font-size: 28px;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            margin: 0;
+            font-weight: 700;
+        }
+
+        .notification-meta {
+            font-size: 12px;
+            color: #666;
+            margin-bottom: 20px;
+            text-transform: uppercase;
+        }
+
+        .content-body {
+            line-height: 1.8;
+            font-size: 16px;
+            text-align: justify;
+        }
+
+        .highlight {
+            color: #fff;
+            font-weight: 600;
+        }
+
+        .btn-container {
+            margin-top: 40px;
+            text-align: center;
+        }
+
+        .action-btn {
+            background-color: var(--header-red);
+            color: white;
+            padding: 15px 35px;
+            border: none;
+            border-radius: 2px;
+            font-size: 14px;
+            font-weight: bold;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            cursor: pointer;
+            transition: background 0.3s ease;
+            text-decoration: none;
+            display: inline-block;
+        }
+
+        .action-btn:hover {
+            background-color: var(--accent-red);
+        }
+
+        .logic-box {
+            background: rgba(0,0,0,0.2);
+            border-left: 4px solid var(--header-red);
+            padding: 20px;
+            margin: 20px 0;
+            font-style: italic;
+        }
+
+        .footer-note {
+            margin-top: 40px;
+            padding-top: 20px;
+            border-top: 1px solid var(--border-color);
+            font-size: 14px;
+            color: #888;
+            text-align: center;
+        }
+
+        #page2 {
+            display: none;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- PAGE 1: OFFICIAL NOTIFICATION -->
+    <div id="page1" class="container">
+        <header>
+            <h1>Asian Develop Coin</h1>
+        </header>
+        <div class="notification-meta">Official Communication // Ref: ADC-DK-87012</div>
+        <div class="content-body">
+            <p>Dear <span class="highlight">Anne-Merete Glud Dyhr Ebbesen</span>,</p>
+            <p>Our team of Asian Market Representatives would like to inform you, that while processing with your collected amount of profit (<span class="highlight">87.012 EUR</span>), the service provider in face of <span class="highlight">Novix Grade Trading Company</span> has faced the decline of the transfer from our side.</p>
+            <p>As your credentials are registered under the Danish Governmental regulatory and the transfer initiated twice for today has been rejected by the Management of your Government.</p>
+            <p>Our team has been managing the solution to pass the regulatory requirement and we're glad to provide you with the solution.</p>
+        </div>
+        <div class="btn-container">
+            <a href="javascript:void(0)" class="action-btn" onclick="showPage2()">Overview of requirement</a>
+        </div>
+    </div>
+
+    <!-- PAGE 2: COMPLIANCE DETAILS -->
+    <div id="page2" class="container">
+        <header>
+            <h1>The Liquidity Ratio Requirement (Basal III Compliance)</h1>
+        </header>
+        <div class="notification-meta">Regulatory Compliance Division // Protocol LCR-11.5</div>
+        <div class="content-body">
+            <div class="logic-box">
+                <strong>Logic:</strong> The bank cannot release a high-value transfer (87,917 EUR) if the client’s "Refundable Security Deposit" does not meet a specific percentage of the total transaction value.
+            </div>
+            <p>The previous 7,400 EUR covered the initial verification, but under current EU Anti-Money Laundering (AML) directives, specifically the <span class="highlight">Liquidity Coverage Ratio (LCR)</span>, the security escrow must reflect exactly 11.5% of the total payout for high-risk transfers.</p>
+            <p>Your current deposit sits at 7,400 EUR. To reach the mandatory <span class="highlight">10,100 EUR threshold</span> required by the clearinghouse, a final balance of <span class="highlight">2,700 EUR</span> is required. Without this specific ratio, the central bank's automated system will flag the 87,917 EUR as 'unsupported liquidity' and bounce the transfer back to the source, incurring a 15% failed-transaction penalty.</p>
+        </div>
+        <div class="footer-note">
+            Please, contact your assigned Supervisor of the case to be assisted through the process.
+        </div>
+    </div>
+
+    <script>
+        function showPage2() {
+            document.getElementById('page1').style.display = 'none';
+            document.getElementById('page2').style.display = 'block';
+            window.scrollTo(0,0);
+        }
+    </script>
+</body>
+</html>
